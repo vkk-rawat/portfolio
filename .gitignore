@@ -86,3 +86,6 @@ desktop.ini
 
 # Test output
 coverage/
+
+# Next.js build output
+.next/
