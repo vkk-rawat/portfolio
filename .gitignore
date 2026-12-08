@@ -55,3 +55,34 @@ Thumbs.db
 # =========================
 .cache/
 .tmp/
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Deployment
+.vercel/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# TypeScript cache
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+
+# Test output
+coverage/
