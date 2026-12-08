@@ -89,3 +89,17 @@ coverage/
 
 # Next.js build output
 .next/
+
+# Generated build and cache files
+.next/
+dist/
+.vercel/
+node_modules/
+
+# Logs and TypeScript cache
+*.log
+*.tsbuildinfo
+
+
+# PowerShell cache
+Microsoft/Windows/PowerShell/
